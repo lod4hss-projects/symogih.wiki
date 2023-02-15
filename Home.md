@@ -1,9 +1,9 @@
 Suite à la discussion du 15 février 2023, nous allons procéder par étapes pour l'import des données de la BHP.
 
-Tout d'abord nous commencerons par importer les données issus de la table `actor`. Celle-ci nous permettra d'importer toutes les personnes, de réouvrir les projets SYMOGIH (par leur existance dans Geovistory) et de éventuellement tester quelques stratégie de *record linkage*.
+Tout d'abord nous commencerons par importer les données issus de la table `actor`. Celle-ci nous permettra d'importer toutes les personnes, de réouvrir les projets SYMOGIH (par leur existence dans Geovistory) et de éventuellement tester quelques stratégies de *record linkage*.
 
-Pour ce faire, nous allons créer un projet global, qui comportera **toutes les données** issues de la BHP, il pourra être nommé "Symogih - BHP". Ce projet sera *in fine* une photo des données telles qu'elles existaient dans la BHP, lorsque celle-ci a été cloturée. 
-Grâce à la fonctionnalité "Projet" disponible dans Geovistory, nous pourrons créer autant de projet qui, d'une part existait dans la table `collective_actor` pour reproduire le but de cette table, mais aussi d'ajouter les différents projets individuels qui ne passaient pas par cette table, grâce au "creator" disponible dans les différentes table.
+Pour ce faire, nous allons créer un projet global, qui comportera **toutes les données** issues de la BHP, il pourra être nommé "Symogih - BHP". Ce projet sera *in fine* une "photo des données" telles qu'elles existaient dans la BHP, lorsque celle-ci a été cloturée. 
+Grâce à la fonctionnalité "Projet" disponible dans Geovistory, nous pourrons créer autant de projet qui, d'une part existaient dans la table `collective_actor` pour reproduire le but de cette table, mais aussi d'ajouter les différents projets individuels qui ne passaient pas par cette table, grâce au "creator" disponible dans les différentes table.
 
 Ce projet sera réalisé de pair par un "importateur" des données, et un spécialiste de la BHP.
 
