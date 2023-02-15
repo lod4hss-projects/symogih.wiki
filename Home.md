@@ -1,14 +1,15 @@
+Suite à la discussion du 15 février 2023, nous allons procéder par étapes pour l'import des données de la BHP.
 
-This wiki is automatically generated based on the database that has been provided. 
-It lists all the tables and all the columns that has been found in the database.
+Tout d'abord nous commencerons par importer les données issus de la table `actor`. Celle-ci nous permettra d'importer toutes les personnes, de réouvrir les projets SYMOGIH (par leur existance dans Geovistory) et de éventuellement tester quelques stratégie de *record linkage*.
 
-In case the database was a PostgreSQL database, it also added additional information like the data type, if the information in this column can be null, or even the default value.
-In case it was a folder database (a folder of CSV or Excel files), these information has to be added manually.
+Pour ce faire, nous allons créer un projet global, qui comportera **toutes les données** issues de la BHP, il pourra être nommé "Symogih - BHP". Ce projet sera *in fine* une photo des données telles qu'elles existaient dans la BHP, lorsque celle-ci a été cloturée. 
+Grâce à la fonctionnalité "Projet" disponible dans Geovistory, nous pourrons créer autant de projet qui, d'une part existait dans la table `collective_actor` pour reproduire le but de cette table, mais aussi d'ajouter les différents projets individuels qui ne passaient pas par cette table, grâce au "creator" disponible dans les différentes table.
 
-The goal of this wiki is to make a documentation of what information can be found in the database.
-This can be usefull for different use case. Initially we needed this wiki in order to make an alignment when merging different information that do not follow the same ontology: it is a way to map each column of the incoming information into the ontology of the receiver database. For doing that, ontology specialists can add needed columns on created pages.
+Ce projet sera réalisé de pair par un "importateur" des données, et un spécialiste de la BHP.
 
-Here are all the tables/columns that has been identified:
+
+Ci-après la liste de toutes les tables disponibles dans la BHP. Cette liste permet d'identifier les données (colonnes) et de mapper le modèle existant dans la BHP, à celui d'OntoMe pour pouvoir être importé dans Geovistory.
+
 
 - Table [abstract_object](table-abstractobject)
 - Table [abstract_object_name](table-abstractobjectname)
