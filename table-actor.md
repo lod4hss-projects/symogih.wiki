@@ -25,3 +25,4 @@
 
 Questions:
 - Quel est le but/sens des colonnes `notes_begin` et `notes_end`? Je trouve dans ces colonnes uniquement les valeurs suivantes: [1, 2, 3, 4, 5, vide].
+- De même avec la colonne `notes`?
