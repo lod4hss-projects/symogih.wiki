@@ -27,3 +27,4 @@ Questions:
 - Quel est le but/sens des colonnes `notes_begin` et `notes_end`? Je trouve dans ces colonnes uniquement les valeurs suivantes: [1, 2, 3, 4, 5, vide].
 - De même avec la colonne `notes`?
 - A quoi correspond la colonne `concat_name`? Je ne vois pas le lien avec la table `actor_name`.
+- A quoi correspond les colonnes `standard_text_property` et `count_text_property`?
