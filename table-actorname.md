@@ -38,3 +38,6 @@
 Questions:
 
 - A quoi correspond la colonne 'name_number'? Les valeurs présentent sont ['', 1, 2, 3, 4, 5, 6, 7, 11, 111]
+- Que représente la colonne 'is_standard_name'? (Plus de 91% de True)
+- Que représente la colonne 'ordinal_text'? (Moins de 0.3% renseignés)
+- Similaire pour 'ordinal_number'? (Moins de 0.1% renseignés?
