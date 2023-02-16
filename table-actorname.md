@@ -33,3 +33,8 @@
 | title              | character varying           | YES           |                                                       |            |           |        |
 | is_standard_name   | boolean                     | YES           |                                                       |            |           |        |
 | begin_month        | integer                     | YES           |                                                       |            |           |        |
+
+
+Questions:
+
+- A quoi correspond la colonne 'name_number'? Les valeurs présentent sont ['', 1, 2, 3, 4, 5, 6, 7, 11, 111]
