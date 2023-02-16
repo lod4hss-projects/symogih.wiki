@@ -28,3 +28,4 @@ Questions:
 - De même avec la colonne `notes`?
 - A quoi correspond la colonne `concat_name`? Je ne vois pas le lien avec la table `actor_name`.
 - A quoi correspond les colonnes `standard_text_property` et `count_text_property`? J'observe des balises html dans certaines `standard_text_property`.
+- Pour les *names* et les *text_property*, faisons nous confiance à ce qu'il y a dans la table actor, où est-il préférable de prendre ces informations directement dans les tables `actor_name`, `actor_text_property`?
