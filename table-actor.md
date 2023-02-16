@@ -24,4 +24,4 @@
 | notes_end              | character                   | YES           |                                             |            |           |        |
 
 Questions:
-- Quel est le but/sens des colonnes `notes_begin` et `notes_end`? Je trouves dans ces colonnes uniquement les valeurs suivantes: [1, 2, 3, 4, 5, vide].
+- Quel est le but/sens des colonnes `notes_begin` et `notes_end`? Je trouve dans ces colonnes uniquement les valeurs suivantes: [1, 2, 3, 4, 5, vide].
