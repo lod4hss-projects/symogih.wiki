@@ -5,11 +5,11 @@
 |:-----------------------|:----------------------------|:--------------|:--------------------------------------------|:-----------|:----------|:-------|
 | concat_actr            | character varying           | YES           |                                             |Identifiant de l'acteur.|           |        |
 | certainty_end          | character                   | YES           |                                             |Certitude de l'année de décès.|           |Voir Compléments.|
-| standard_text_property | text                        | YES           |                                             |Description standard de l'acteur reprise par trigger de la table 'actor_text_property'.|Ne pas importer.|        |
+| standard_text_property | text                        | YES           |                                             |Description standard de l'acteur reprise par trigger de la table actor_text_property.|Ne pas importer.|        |
 | creator                | integer                     | YES           |                                             |Identifiant du créateur (table 'admin_users').|           |        |
-| count_text_property    | integer                     | YES           | 0                                           |Nombre de descriptions créées pour un acteur à partir de la table 'actor_text_property'.|Ne pas importer.|        |
+| count_text_property    | integer                     | YES           | 0                                           |Nombre de descriptions créées pour un acteur à partir de la table actor_text_property.|Ne pas importer.|        |
 | modifier               | integer                     | YES           |                                             |Identifiant du dernier modificateur (table 'admin_users').|           |        |
-| concat_standard_name   | character varying           | YES           |                                             |Nom concaténé de l'acteur reconstitué par trigger de la table 'actor_name'.|           ||
+| concat_standard_name   | character varying           | YES           |                                             |Nom concaténé de l'acteur reconstitué par trigger de la table actor_name.|           ||
 | certainty_begin        | character                   | YES           |                                             |Certitude de l'année de naissance.|           |Voir Compléments.|
 | fk_abob_type_actor     | integer                     | YES           | 104                                         |Type d'acteur.|           |104 correspond à Être humain.|
 | concat_names           | text                        | YES           |                                             |Liste des noms concaténés de l'acteur repris par un trigger de la table actor_name.|Ne pas importer.|        |
@@ -25,7 +25,7 @@
 
 ## Questions
 - Quel est le but/sens des colonnes `notes_begin` et `notes_end`? Je trouve dans ces colonnes uniquement les valeurs suivantes: [1, 2, 3, 4, 5, vide].
-  - 'notes_begin' qualifie l'année de naissance, 'notes_end' l'année de décès avec les valeurs suivantes :
+  - `notes_begin` qualifie l'année de naissance, `notes_end` l'année de décès avec les valeurs suivantes :
     - 1 Jusqu'à (inclus)
     - 2 Exact
     - 3 Autour de
@@ -34,10 +34,10 @@
 - De même avec la colonne `notes`?
   - C'est un champ de notes complémentaires.
 - A quoi correspond la colonne `concat_name`? Je ne vois pas le lien avec la table `actor_name`.
-  - Cette colonne est remplie par un trigger qui reprend l'ensemble des noms d'un acteur présents dans la table 'actor_name'. Elle ne sert que pour faciliter la recherche et ne devra donc pas être importée.
+  - Cette colonne est remplie par un trigger qui reprend l'ensemble des noms d'un acteur présents dans la table `actor_name`. Elle ne sert que pour faciliter la recherche et ne devra donc pas être importée.
 - A quoi correspondent les colonnes `standard_text_property` et `count_text_property`? J'observe des balises html dans certaines `standard_text_property`.
-  - 'standard_text_property' est la description standard de l'acteur reprise par trigger de la table 'actor_text_property'. Elle ne sert que pour faciliter la recherche et ne devra donc pas être importée.
-  - 'count_text_property' indique le nombre de descriptions créées pour un acteur à partir de la table 'actor_text_property'. Cette colonne ne sera pas importée.
+  - `standard_text_property` est la description standard de l'acteur reprise par trigger de la table `actor_text_property`. Elle ne sert que pour faciliter la recherche et ne devra donc pas être importée.
+  - `count_text_property` indique le nombre de descriptions créées pour un acteur à partir de la table `actor_text_property`. Cette colonne ne sera pas importée.
 - Pour les *names* et les *text_property*, faisons nous confiance à ce qu'il y a dans la table `actor`, ou est-il préférable de prendre ces informations directement dans les tables `actor_name`, `actor_text_property`?
   - Il est préférable de prendre les informations directement dans les tables correspondantes.
 
