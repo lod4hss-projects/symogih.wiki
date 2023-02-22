@@ -41,7 +41,7 @@
 - GM: Pour les *names* et les *text_property*, faisons nous confiance à ce qu'il y a dans la table `actor`, ou est-il préférable de prendre ces informations directement dans les tables `actor_name`, `actor_text_property`?
   - VA : Il est préférable de prendre les informations directement dans les tables correspondantes.
   - GM: Est ce que cela signifie qu'on n'importera pas le champ `actor.notes` au profit de `actor_text_property.text` ?
-    - VA : Les deux champs seront importés. `actor.notes' en tant que commentaire, `actor_text_property.text` en tant que définition.
+    - VA : Les deux champs seront importés. `actor.notes` en tant que commentaire, `actor_text_property.text` en tant que définition.
 
 ## Compléments
 ### notes_begin et notes_end
