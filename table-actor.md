@@ -24,22 +24,23 @@
 | notes_end              | character                   | YES           |                                             |Qualifie l'année de décès|           |Voir Compléments.|
 
 ## Questions
-- Quel est le but/sens des colonnes `notes_begin` et `notes_end`? Je trouve dans ces colonnes uniquement les valeurs suivantes: [1, 2, 3, 4, 5, vide].
+- GM: Quel est le but/sens des colonnes `notes_begin` et `notes_end`? Je trouve dans ces colonnes uniquement les valeurs suivantes: [1, 2, 3, 4, 5, vide].
   - `notes_begin` qualifie l'année de naissance, `notes_end` l'année de décès avec les valeurs suivantes :
     - 1 Jusqu'à (inclus)
     - 2 Exact
     - 3 Autour de
     - 4 À partir de (inclus)
     - 5 n'est pas utilisé
-- De même avec la colonne `notes`?
+- GM: De même avec la colonne `notes`?
   - C'est un champ de notes complémentaires.
-- A quoi correspond la colonne `concat_name`? Je ne vois pas le lien avec la table `actor_name`.
+- GM: A quoi correspond la colonne `concat_name`? Je ne vois pas le lien avec la table `actor_name`.
   - Cette colonne est remplie par un trigger qui reprend l'ensemble des noms d'un acteur présents dans la table `actor_name`. Elle ne sert que pour faciliter la recherche et ne devra donc pas être importée.
-- A quoi correspondent les colonnes `standard_text_property` et `count_text_property`? J'observe des balises html dans certaines `standard_text_property`.
+- GM: A quoi correspondent les colonnes `standard_text_property` et `count_text_property`? J'observe des balises html dans certaines `standard_text_property`.
   - `standard_text_property` est la description standard de l'acteur reprise par trigger de la table `actor_text_property`. Elle ne sert que pour faciliter la recherche et ne devra donc pas être importée.
   - `count_text_property` indique le nombre de descriptions créées pour un acteur à partir de la table `actor_text_property`. Cette colonne ne sera pas importée.
-- Pour les *names* et les *text_property*, faisons nous confiance à ce qu'il y a dans la table `actor`, ou est-il préférable de prendre ces informations directement dans les tables `actor_name`, `actor_text_property`?
+- GM: Pour les *names* et les *text_property*, faisons nous confiance à ce qu'il y a dans la table `actor`, ou est-il préférable de prendre ces informations directement dans les tables `actor_name`, `actor_text_property`?
   - Il est préférable de prendre les informations directement dans les tables correspondantes.
+  - GM: Est ce que cela signifie qu'on n'importera pas le champ `actor.notes` au profit de `actor_text_property.text` ?
 
 ## Compléments
 ### notes_begin et notes_end
