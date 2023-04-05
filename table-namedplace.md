@@ -3,9 +3,9 @@
 
 | column_name            | data_type                   | is_nullable   | column_default                                          | Remarque   | Mapping   | Note   |
 |:-----------------------|:----------------------------|:--------------|:--------------------------------------------------------|:-----------|:----------|:-------|
-| notes_end              | character                   | YES           |                                                         |            |           |        |
-| fk_abob_type_napl      | integer                     | YES           |                                                         |            |           |        |
-| certainty_begin        | character                   | YES           |                                                         |            |           |        |
+| notes_end              | character                   | YES           |                                                         | Qualifie le début d'existence du lieu           |  Voir Compléments.         |        |
+| fk_abob_type_napl      | integer                     | YES           |                                                         |  Type de lieu. Probablement à considérer comme des classes différentes.         |           |Voir compléments.        |
+| certainty_begin        | character                   | YES           |                                                         | Certitude de l'année de début d'existence du lieu.|           |Voir Compléments.|
 | concat_classes         | text                        | YES           |                                                         |            |           |        |
 | concat_standard_name   | character varying           | YES           |                                                         |            |           |        |
 | concat_napl            | character varying           | YES           |                                                         |            |           |        |
