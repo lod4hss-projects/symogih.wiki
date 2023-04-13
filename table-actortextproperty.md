@@ -16,11 +16,3 @@
 | modifier               | integer                     | YES           |                                                                   |            Identifiant du dernier modificateur (table admin_users).|           |Il serait bien de conserver cette donnée.|
 
 ## Questions
-
-## Compléments
-
-### property_type
-Liste fermée :
-- notice : correspond à la définition de l'acteur
-- notice_web : correspond à la définition de l'acteur avec l'autorisation de la publier sur le site web. Il a été décidé que toutes les définitions étaient publiables, notice et notice_web sont donc équivalents.
-- complément : notes complémentaires. Elles n'ont pas valeur de définition mais viennent la compléter.
