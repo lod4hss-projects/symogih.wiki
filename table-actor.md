@@ -46,7 +46,7 @@
 ## Compléments particuliers
 
 ### fk_abob_type_actor
-- 104 : Être humain, voir Semantic-Data-for-Humanities/Alignement_symogih.org#10
+- 104 : Être humain, voir [semantic-data-for-humanities/alignement_symogih.org#10](https://github.com/Semantic-Data-for-Humanities/Alignement_symogih.org/issues/10)
 - 105 : Animal
 - 106 : Personnage symbolique
 
