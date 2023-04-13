@@ -19,11 +19,11 @@
 | creator                | integer                     | YES           |                                                         | Identifiant du créateur (table 'admin_users').           |           |        |
 | comment_end_year       | character varying           | YES           |                                                         |N’apparaît pas dans la BHP, probablement obsolète.            |           |        |
 | count_text_property    | integer                     | YES           | 0                                                       |Nombre de descriptions créées pour un acteur à partir de la table actor_text_property.            | Ne pas importer. |        |
-| certainty_end          | character                   | YES           |                                                         |Certitude de l'année de décès.            |           |        |
+| certainty_end          | character                   | YES           |                                                         |Certitude de l'année de décès.            |           |Voir Compléments.|
 | creation_time          | timestamp without time zone | YES           |                                                         |Date de création du lieu.            |           |        |
 | end_year               | integer                     | YES           |                                                         |Date de fin d'existence du lieu.            |           |        |
 | standard_longitude     | numeric                     | YES           |                                                         | Longitude standard du lieu repris de la table spatial_location.           |           |        |
 | modification_time      | timestamp without time zone | YES           |                                                         |Date de dernière modification.            |           |        |
-| notes_begin            | character                   | YES           |                                                         |Qualifie la date de début.            |           |        |
+| notes_begin            | character                   | YES           |                                                         |Qualifie la date de début.            |           |Voir Compléments.|
 | historical_period      | character varying           | YES           |                                                         |N’apparaît pas dans la BHP, probablement obsolète.            |           |        |
 | standard_text_property | text                        | YES           |                                                         |Description standard du lieu reprise par trigger de la table actor_text_property.        | Ne pas importer.|        |
