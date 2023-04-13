@@ -27,3 +27,18 @@
 | notes_begin            | character                   | YES           |                                                         |Qualifie la date de début.            |           |Voir Compléments.|
 | historical_period      | character varying           | YES           |                                                         |N’apparaît pas dans la BHP, probablement obsolète.            |           |        |
 | standard_text_property | text                        | YES           |                                                         |Description standard du lieu reprise par trigger de la table actor_text_property.        | Ne pas importer.|        |
+
+## Compléments particuliers
+
+### fk_abob_type_napl
+
+Voir ce ticket : https://github.com/Semantic-Data-for-Humanities/Alignement_symogih.org/issues/30
+
+| Type | Id AbOb | Nombre d'instances de NaPl |
+| ----- | ------------ | -------------------------------------- |
+| Lieu habité |	156	| 49644 |
+| Région géographique |	245	| 84 |
+| Adresse |	695	| 30587 |
+| Élément géographique naturel |	696	| 576 |
+| Territoire |	697	| 46371 |
+| Surface d'infrastructure |	698	| 202 |
