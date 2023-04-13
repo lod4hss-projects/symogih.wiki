@@ -1,4 +1,4 @@
-Compléments communs à toutes les entités
+Compléments communs à plusieurs entités
 
 ### notes_begin et notes_end
 1. Jusqu'à (inclus)
@@ -10,3 +10,9 @@ Compléments communs à toutes les entités
 1. certain
 1. reconstituée
 1. postulée
+
+### property_type
+Liste fermée :
+- notice : correspond à la définition de l'objet.
+- notice_web : correspond à la définition de l'objet avec l'autorisation de la publier sur le site web. Il a été décidé que toutes les définitions étaient publiables, notice et notice_web sont donc équivalentes.
+- complément : notes complémentaires. Elles n'ont pas valeur de définition mais viennent la compléter.
