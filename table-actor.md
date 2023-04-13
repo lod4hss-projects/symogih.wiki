@@ -43,17 +43,7 @@
   - GM: Est ce que cela signifie qu'on n'importera pas le champ `actor.notes` au profit de `actor_text_property.text` ?
     - VA : Les deux champs seront importés. `actor.notes` en tant que commentaire, `actor_text_property.text` en tant que définition.
 
-## Compléments
-### notes_begin et notes_end
-1. Jusqu'à (inclus)
-1. Exact
-1. Autour de
-1. À partir de (inclus)
-
-### certainty_begin et certainty_end
-1. certain
-1. reconstituée
-1. postulée
+## Compléments particuliers
 
 ### fk_abob_type_actor
 - 104 : Être humain
