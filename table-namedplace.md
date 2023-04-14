@@ -42,3 +42,7 @@ Voir ce ticket : https://github.com/Semantic-Data-for-Humanities/Alignement_symo
 | Élément géographique naturel |	696	| 576 |
 | Territoire |	697	| 46371 |
 | Surface d'infrastructure |	698	| 202 |
+
+
+GM:
+En regardant l'analyse exploratoire, on se rend compte qu'il y a que 4% des places qui ont une certainty (begin et end) non nulle (égale à 1). La donnée est donc majoritairement absente (~96% de null) de la base de donnée. Y a t'il un intérêt de tout de même la garder?
