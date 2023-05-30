@@ -6,7 +6,7 @@ Compléments communs à plusieurs entités
 1. Autour de
 1. À partir de (inclus)
 
-### certainty_begin et certainty_end
+### certainty_begin, certainty_end et certainty_date
 1. certain
 1. reconstituée
 1. postulée
