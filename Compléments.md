@@ -20,11 +20,11 @@ Liste fermée :
 ## Compléments sur les dates
 
 ### Type de date
-- Dans la BHP, les dates peuvent être typées :+1: 
-  - La plus simple, une date unique, information_date.fk_abob_type_information_date = 246 : P82 at some time within
-  - Dans les cas où l'utilisateur ne connait pas exactement la date de l'information mais uniquement la période dans laquelle elle a pu se dérouler, il peut préciser un intervalle de dates dans lequel il sait que l'événement a eu lieu. Cet intervalle est composé d'une "date unique (à partir de, inclus)", information_date.fk_abob_type_information_date = 1125, et d'une "date unique (jusqu'à, inclus)", information_date.fk_abob_type_information_date = 1126.
-    - 1125 : P82a begin of the begin
-    - 1126 : P82b end of the end
+- Dans la BHP, les dates peuvent être typées : 
+  - La plus simple, une date unique, information_date.fk_abob_type_information_date = 246 -> P82 at some time within
+  - Si la date unique n'est pas exactement connue, l'utilisateur a pu préciser un intervalle :
+    - Date unique (à partir de, inclus) : information_date.fk_abob_type_information_date = 1125 -> P82a begin of the begin
+    - Date unique (jusqu'à, inclus) : information_date.fk_abob_type_information_date = 1126 -> P82b end of the end
 - Autres types (en cours)
 
 ### Indication de fiabilité
