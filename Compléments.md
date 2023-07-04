@@ -54,12 +54,24 @@ Liste fermée :
 
 ### Alignement des types
 
+- Person Appellation in a Language Type
+
 | Type symogih | pk abob symogih | pk GV |
 | ------------ | ---------- | ----- |
 | Surnom       | 1063       | 874320 |
 | Pseudonyme   | 1062       | 8067002 |
 | Nom de fonction | 1061    | 8067013 |
 | Nom de religion | 1059    | 8067024 |
+| Nom de baptême | 1060     | 8067035 |
+| Nom civil    | 1058       | 8067046 |
+| Nom d'usage  | 1368       | 8067059 |
+
+- Appellation in a Language Type
+
+| Type symogih | pk abob symogih | pk GV |
+| Surnom       | 1063            | 8067077 |
+| Sigle        | 1270            | 1661195 |
+| Nom          | 1253            | 1645890 |
 
 ## Association à un projet
 - cf. Semantic-Data-for-Humanities/Alignement_symogih.org#176
