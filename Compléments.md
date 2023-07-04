@@ -44,6 +44,23 @@ Liste fermée :
   - cas 2 : information_date.notes
     - TeEn geov:P19 has comment geov:C20 Comment geov:P22 has comment type "Notes sur la date" (id GV 8065632).
 
+## Compléments sur les noms
+- Dans la BHP, les noms peuvent être typés :
+  - Pour les acteurs : actor_name.fk_abob_name_type
+  - Pour les autres objets : [objet]_name.fk_abob_[objet]_name_type
+- Alignement GV :
+  - Pour les acteurs : sdh:C38 Person Appellation in a Language sdh:P14 has appellation for language type sdh:C39 Person Appellation in a Language Type
+  - Pour les autres objets : sdh:C11 Appellation in a Language sdh:P14 has appellation for language type sdh:C12 Appellation in a Language Type
+
+### Alignement des types
+
+| Type symogih | pk abob symogih | pk GV |
+| ------------ | ---------- | ----- |
+| Surnom       | 1063       | 874320 |
+| Pseudonyme   | 1062       | 8067002 |
+| Nom de fonction | 1061    | 8067013 |
+| Nom de religion | 1059    | 8067024 |
+
 ## Association à un projet
 - cf. Semantic-Data-for-Humanities/Alignement_symogih.org#176
 - associate_project.fk_collective_actor [associate_project.fk_object = actor.concat_actr]
