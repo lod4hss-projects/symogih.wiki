@@ -69,6 +69,7 @@ Liste fermée :
 - Appellation in a Language Type
 
 | Type symogih | pk abob symogih | pk GV |
+| ------------ | ---------- | ----- |
 | Surnom       | 1063            | 8067077 |
 | Sigle        | 1270            | 1661195 |
 | Nom          | 1253            | 1645890 |
