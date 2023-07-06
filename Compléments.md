@@ -49,7 +49,20 @@ Liste fermée :
   - Si on connaît une période intermédiaire sûre :
     - Période intermédiaire (à partir de, inclus) : information_date.fk_abob_type_information_date = 1289 -> P81a end of the begin
     - Période intermédiaire (jusqu'à, inclus) : information_date.fk_abob_type_information_date = 1290 -> P81b begin of the end
-- Autres types (en cours)
+- Autres types voir tableau
+
+| Type date symogih | pk abob symogih | propriété GV |
+| ------------ | ---------- | ----- |
+| Date unique  | 246        | P82   |
+| Date unique (à partir de, inclus) | 1125 | P82a |
+| Date unique (jusqu'à, inclus) | 1126 | P82b |
+| Date intermédiaire | 258 | P81 |
+| Période intermédiaire (à partir de, inclus) | 1289 |P81a |
+| Période intermédiaire (jusqu'à, inclus) | 1290 | P81b |
+| Date de début (à partir de, inclus) | 1322 | P82a |
+| Date de début (jusqu'à, inclus) | 1323 | P81a |
+| Date de fin (à partir de, inclus) | 1127 | P81b |
+| Date de fin (jusqu'à, inclus) | 1128 | P82b |
 
 ### Indication de fiabilité
 - Dans la BHP, il est possible aussi de préciser la fiabilité de la date, ce qui n'est pas possible dans GV. Si elle est exacte, aucun problème. Si elle est postulée ou reconstituée, il faut garder la trace de cette précision en ajoutant un commentaire dans l'événement. Cf. https://github.com/geovistory/symogih/wiki/Compl%C3%A9ments
