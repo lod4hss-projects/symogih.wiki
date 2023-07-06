@@ -95,6 +95,16 @@ Liste fermée :
   - Commentaire sur la date de début : XX_name.comment_begin_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P19 has comment geov:C20 Comment [XX_name.comment_begin_year] geov:P22 has comment type "Commentaire sur la date de début" (id GV 8257279).
   - Commentaire sur la date de fin : XX_name.comment_end_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P19 has comment geov:C20 Comment [XX_name.comment_end_year] geov:P22 has comment type "Commentaire sur la date de fin" (id GV 8257290).
 
+## Notices d'autorité
+- cf. Semantic-Data-for-Humanities/Alignement_symogih.org#167
+- URI de l'autorité : resource_address.uri | documentation.identifier
+- Avec :
+  - documentation.fk_documented_object = objet de départ
+  - documentation.fk_documenting_entity = objet numérique correspondant à l'institution qui attribue l'autorité
+  - documentation.identifier = l'identifiant dans le système d'autorité
+  - resource_adress_concatenation.fk_digital_object = documentation.fk_documenting_entity [moins DiOb...]
+  - resource_adress_concatenation.fk_resource_address = resource_adress.pk_ressource_adress
+
 ## Association à un projet
 - cf. Semantic-Data-for-Humanities/Alignement_symogih.org#176
 - associate_project.fk_collective_actor [associate_project.fk_object = actor.concat_actr]
