@@ -59,8 +59,10 @@ Liste fermée :
 | Date intermédiaire | 258 | P81 |
 | Période intermédiaire (à partir de, inclus) | 1289 |P81a |
 | Période intermédiaire (jusqu'à, inclus) | 1290 | P81b |
+| Date de début |1321|P82a|
 | Date de début (à partir de, inclus) | 1322 | P82a |
 | Date de début (jusqu'à, inclus) | 1323 | P81a |
+| Date de fin |256|P82b|
 | Date de fin (à partir de, inclus) | 1127 | P81b |
 | Date de fin (jusqu'à, inclus) | 1128 | P82b |
 
