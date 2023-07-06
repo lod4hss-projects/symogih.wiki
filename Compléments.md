@@ -45,6 +45,8 @@ Liste fermée :
     - TeEn geov:P19 has comment geov:C20 Comment geov:P22 has comment type "Notes sur la date" (id GV 8065632).
 
 ## Compléments sur les noms
+
+### Type de nom
 - Dans la BHP, les noms peuvent être typés :
   - Pour les acteurs : actor_name.fk_abob_name_type
   - Pour les autres objets : [objet]_name.fk_abob_[objet]_name_type
@@ -52,7 +54,7 @@ Liste fermée :
   - Pour les acteurs : sdh:C38 Person Appellation in a Language sdh:P14 has appellation for language type sdh:C39 Person Appellation in a Language Type
   - Pour les autres objets : sdh:C11 Appellation in a Language sdh:P14 has appellation for language type sdh:C12 Appellation in a Language Type
 
-### Alignement des types
+#### Alignement des types
 
 - Person Appellation in a Language Type
 
@@ -73,6 +75,15 @@ Liste fermée :
 | Surnom       | 1063            | 8067077 |
 | Sigle        | 1270            | 1661195 |
 | Nom          | 1253            | 1645890 |
+
+### Temporalité des noms
+
+- Dans la BHP, l'utilisation des noms peut être associée à une temporalité avec une date de début et une date de fin : 
+  - Date de début : XX_name.begin_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P82a begin of the begin "XX_name.begin_year"
+  - Date de fin : XX_name.end_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P82b end of the end "XX_name.begin_year"
+- Ces dates peuvent être commentées :
+  - Commentaire sur la date de début : XX_name.comment_begin_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P19 has comment geov:C20 Comment [XX_name.comment_begin_year] geov:P22 has comment type "Commentaire sur la date de début" (id GV 8257279).
+  - Commentaire sur la date de fin : XX_name.comment_end_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P19 has comment geov:C20 Comment [XX_name.comment_end_year] geov:P22 has comment type "Commentaire sur la date de fin" (id GV 8257290).
 
 ## Association à un projet
 - cf. Semantic-Data-for-Humanities/Alignement_symogih.org#176
