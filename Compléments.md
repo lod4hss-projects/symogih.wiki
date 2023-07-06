@@ -17,6 +17,16 @@ Liste fermée :
 - notice_web : correspond à la définition de l'objet avec l'autorisation de la publier sur le site web. Il a été décidé que toutes les définitions étaient publiables, notice et notice_web sont donc équivalentes.
 - complément : notes complémentaires. Elles n'ont pas valeur de définition mais viennent la compléter.
 
+## Notices texte
+- Les objets BHP sont définis par des notices qui peuvent être de plusieurs types : notices, notices web, compléments et notes.
+- cf. Semantic-Data-for-Humanities/Alignement_symogih.org#167
+
+- Alignement GV :
+  - notice web ou notice : [objet]_text_property.property_type = notice_web OR notice -> PeIt geov:P18 has definition geov:C19 Definition = [objet]_text_property.text
+  - complément : [objet]_text_property.property_type = complément -> PeIt geov:P18 has definition geov:C19 Definition = [objet]_text_property.text à faire précéder de "[complément] "
+  - notes : PeIt geov:P18 has definition geov:C19 Definition = [objet].notes à faire précéder de "[notes] "
+- Langue : actor_text_property.lang_iso_code [défaut fra]
+
 ## Compléments sur les dates
 
 ### Type de date
