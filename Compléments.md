@@ -71,6 +71,24 @@ Liste fermée :
   - TeEn geov:P19 has comment geov:C20 Comment avec pour valeur "Date reconstituée" (certainty_date = 2) ou "Date postulée" (certainty_date = 3).
   - Pour indiquer qu'il ne s'agit pas d'un commentaire sur l'entité temporelle mais bien sur la date de cette entité, ajouter un type "Commentaire sur la date" (id GV 7953586) comme valeur pour P22 has comment type.
 
+### Qualification des dates d'un PeIt
+- Certains PeIt n'ont pas d'information de début d'existence et/ou de fin d'existence mais uniquement des dates begin_year et end_year indiquées dans leur table principale.
+- Ces dates peuvent être qualifiées par les colonnes notes_begin et notes_end. Cette qualification permet d'indiquer quelle propriété du time-span utiliser :
+
+| notes_begin | propriété GV |
+| ----------- | ------------ |
+| Jusqu'à (inclus) | P81a |
+| Exact | P82 |
+| Autour de | P81 |
+| À partir de (inclus) | P82a |
+
+| notes_end | propriété GV |
+| --------- | ------------ |
+| Jusqu'à (inclus) | P82b |
+| Exact | P82 |
+| Autour de | P81 |
+| À partir de (inclus) | P81b |
+
 ### Compléments et notes
 
 - Dans la BHP, il est possible d'ajouter des compléments ou des notes sur les dates des entités temporelles, ce qui n'est pas possible dans GV. Il faut pouvoir cependant conserver cette information en ajoutant un commentaire dans l'événement. Ces données se trouvent dans les colonnes information_date.complement, information_date.notes et information_date.date_hour_label.
