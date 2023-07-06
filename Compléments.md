@@ -81,6 +81,7 @@ Liste fermée :
 | Exact | P82 |
 | Autour de | P81 |
 | À partir de (inclus) | P82a |
+| vide | P82 |
 
 | notes_end | propriété GV |
 | --------- | ------------ |
@@ -88,6 +89,7 @@ Liste fermée :
 | Exact | P82 |
 | Autour de | P81 |
 | À partir de (inclus) | P81b |
+| vide | P82 |
 
 ### Compléments et notes
 
