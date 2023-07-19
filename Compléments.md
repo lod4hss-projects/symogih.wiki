@@ -101,6 +101,10 @@ Liste fermée :
 
 ## Compléments sur les noms
 
+### Nom standard
+- Les objets peuvent avoir plusieurs noms mais un seul nom standard qui correspond au "favorite" de la BHP.
+  - [object]_name.is_standard_name = TRUE
+
 ### Type de nom
 - Dans la BHP, les noms peuvent être typés :
   - Pour les acteurs : actor_name.fk_abob_name_type
