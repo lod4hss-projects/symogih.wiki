@@ -77,7 +77,7 @@ Liste fermée :
 
 | notes_begin / notes_end | valeur correspondante | propriété GV |
 | ----------- | ------------ | ------------ |
-| 1 | Jusqu'à (inclus) | P81a |
+| 1 | Jusqu'à (inclus) | P82b |
 | 2 | Exact | P82 |
 | 3 | Autour de | P81 |
 | 4 | À partir de (inclus) | P82a |
