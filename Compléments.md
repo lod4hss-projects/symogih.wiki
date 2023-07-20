@@ -72,23 +72,15 @@ Liste fermée :
   - Pour indiquer qu'il ne s'agit pas d'un commentaire sur l'entité temporelle mais bien sur la date de cette entité, ajouter un type "Commentaire sur la date" (id GV 7953586) comme valeur pour P22 has comment type.
 
 ### Qualification des dates d'un PeIt
-- Certains PeIt n'ont pas d'information de début d'existence et/ou de fin d'existence mais uniquement des dates begin_year et end_year indiquées dans leur table principale.
+- Certains PeIt n'ont pas d'information de début d'existence et/ou de fin d'existence mais uniquement des dates begin_year et end_year indiquées dans leur table principale. Ces deux dates correspondent chacune à un événement différent, elles expriment donc la temporalité du début de cet événement.
 - Ces dates peuvent être qualifiées par les colonnes notes_begin et notes_end. Cette qualification permet d'indiquer quelle propriété du time-span utiliser :
 
-| notes_begin | propriété GV |
+| notes_begin / notes_end | propriété GV |
 | ----------- | ------------ |
 | Jusqu'à (inclus) | P81a |
 | Exact | P82 |
 | Autour de | P81 |
 | À partir de (inclus) | P82a |
-| vide | P82 |
-
-| notes_end | propriété GV |
-| --------- | ------------ |
-| Jusqu'à (inclus) | P82b |
-| Exact | P82 |
-| Autour de | P81 |
-| À partir de (inclus) | P81b |
 | vide | P82 |
 
 ### Compléments et notes
