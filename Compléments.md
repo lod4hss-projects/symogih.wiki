@@ -75,13 +75,13 @@ Liste fermée :
 - Certains PeIt n'ont pas d'information de début d'existence et/ou de fin d'existence mais uniquement des dates begin_year et end_year indiquées dans leur table principale. Ces deux dates correspondent chacune à un événement différent, elles expriment donc la temporalité du début de cet événement.
 - Ces dates peuvent être qualifiées par les colonnes notes_begin et notes_end. Cette qualification permet d'indiquer quelle propriété du time-span utiliser :
 
-| notes_begin / notes_end | propriété GV |
+| notes_begin / notes_end | valeur correspondante | propriété GV |
 | ----------- | ------------ |
-| Jusqu'à (inclus) | P81a |
-| Exact | P82 |
-| Autour de | P81 |
-| À partir de (inclus) | P82a |
-| vide | P82 |
+| 1 | Jusqu'à (inclus) | P81a |
+| 2 | Exact | P82 |
+| 3 | Autour de | P81 |
+| 4 | À partir de (inclus) | P82a |
+| vide | vide | P82 |
 
 ### Compléments et notes
 
