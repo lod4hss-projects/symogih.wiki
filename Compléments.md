@@ -76,7 +76,7 @@ Liste fermée :
 - Ces dates peuvent être qualifiées par les colonnes notes_begin et notes_end. Cette qualification permet d'indiquer quelle propriété du time-span utiliser :
 
 | notes_begin / notes_end | valeur correspondante | propriété GV |
-| ----------- | ------------ |
+| ----------- | ------------ | ------------ |
 | 1 | Jusqu'à (inclus) | P81a |
 | 2 | Exact | P82 |
 | 3 | Autour de | P81 |
