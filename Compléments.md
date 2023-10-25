@@ -119,6 +119,8 @@ Liste fermée :
 | Nom civil    | 1058       | 8067046 |
 | Nom d'usage  | 1368       | 8067059 |
 
+En cas d'absence de type, on considère qu'il s'agit d'un "Nom civil".
+
 - Appellation in a Language Type
 
 | Type symogih | pk abob symogih | pk GV |
@@ -126,6 +128,8 @@ Liste fermée :
 | Surnom       | 1063            | 8067077 |
 | Sigle        | 1270            | 1661195 |
 | Nom          | 1253            | 1645890 |
+
+En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 
 ### Temporalité des noms
 
