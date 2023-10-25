@@ -144,6 +144,9 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 - cf. Semantic-Data-for-Humanities/Alignement_symogih.org#176
 - associate_project.fk_collective_actor [associate_project.fk_object = actor.concat_actr]
 
+### Règles d'association
+
+
 ### Projets symogih.org
 
 * 12114	"Tiers-Ordre régulier de Saint-François"
@@ -172,7 +175,7 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 * 15960	"Correspondance de Jacob Spon (1647-1685)"
 * 16631	"Récits d'émigration du clergé français "
 * 16959	"Réformation et votation"
-* 20890	"Théèse forêts et sociétés"
+* 20890	"Thèse forêts et sociétés"
 * 21223	"Phonobase"
 * 21341	"Recensement forestier de Despine"
 * 21357	"Cimetières et sépultures en France"
