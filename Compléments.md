@@ -146,7 +146,7 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 
 ### Règles d'association
 
-[[https://github.com/geovistory/symogih/blob/main/documentation/AssociationProjet.png|alt=Schéma d'association d'une entité à un projet]]
+[[https://github.com/geovistory/symogih/blob/master/documentation/AssociationProjet.png|alt=Schéma d'association d'une entité à un projet]]
 
 ### Projets symogih.org
 
