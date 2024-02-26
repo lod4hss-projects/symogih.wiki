@@ -189,3 +189,6 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 * 1483135 GV Academic Education & Careers (Community Project)
 * 801348 Monastica
 * 8381499 Établissements d'enseignement technique
+* 373987 Espace intellectuel
+* 8989741 Scholasticon
+* 11033927 Sippaf
