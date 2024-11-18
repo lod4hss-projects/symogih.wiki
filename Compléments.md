@@ -134,11 +134,11 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 ### Temporalité des noms
 
 - Dans la BHP, l'utilisation des noms peut être associée à une temporalité avec une date de début et une date de fin : 
-  - Date de début : XX_name.begin_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P82a begin of the begin "XX_name.begin_year"
-  - Date de fin : XX_name.end_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P82b end of the end "XX_name.begin_year"
+  - Date de début : XX_name.begin_year -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [crm:P82a begin of the begin](https://ontome.net/property/152) "XX_name.begin_year"
+  - Date de fin : XX_name.end_year -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [crm:P82b end of the end](https://ontome.net/property/153) "XX_name.begin_year"
 - Ces dates peuvent être commentées :
-  - Commentaire sur la date de début : XX_name.comment_begin_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P19 has comment geov:C20 Comment [XX_name.comment_begin_year] geov:P22 has comment type "Commentaire sur la date de début" (id GV 8257279).
-  - Commentaire sur la date de fin : XX_name.comment_end_year -> sdh:C38 Person Appellation in a Language OU sdh:C11 Appellation in a Language geov:P19 has comment geov:C20 Comment [XX_name.comment_end_year] geov:P22 has comment type "Commentaire sur la date de fin" (id GV 8257290).
+  - Commentaire sur la date de début : XX_name.comment_begin_year -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [XX_name.comment_begin_year] [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date de début" (id GV 8257279).
+  - Commentaire sur la date de fin : XX_name.comment_end_year -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [XX_name.comment_end_year] [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date de fin" (id GV 8257290).
 
 ## Association à un projet
 - cf. Semantic-Data-for-Humanities/Alignement_symogih.org#176
