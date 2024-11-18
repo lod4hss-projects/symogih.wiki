@@ -69,11 +69,11 @@ Liste fermée :
 ### Indication de fiabilité
 - Dans la BHP, il est possible aussi de préciser la fiabilité de la date, ce qui n'est pas possible dans GV. Si elle est exacte, aucun problème. Si elle est postulée ou reconstituée, il faut garder la trace de cette précision en ajoutant un commentaire dans l'événement. Cf. https://github.com/geovistory/symogih/wiki/Compl%C3%A9ments
   - TeEn [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) avec pour valeur "Date reconstituée" (certainty_date = 2) ou "Date postulée" (certainty_date = 3).
-  - Pour indiquer qu'il ne s'agit pas d'un commentaire sur l'entité temporelle mais bien sur la date de cette entité, ajouter un type "Commentaire sur la date" (id GV 7953586) comme valeur pour P22 has comment type.
+  - Pour indiquer qu'il ne s'agit pas d'un commentaire sur l'entité temporelle mais bien sur la date de cette entité, ajouter un type un comment type : [geov:C20 Comment](https://ontome.net/class/900) [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date" (id GV 7953586).
 
 ### Qualification des dates d'un PeIt
-- Certains PeIt n'ont pas d'information de début d'existence et/ou de fin d'existence mais uniquement des dates begin_year et end_year indiquées dans leur table principale. Ces deux dates correspondent chacune à un événement différent, elles expriment donc la temporalité du début de cet événement.
-- Ces dates peuvent être qualifiées par les colonnes notes_begin et notes_end. Cette qualification permet d'indiquer quelle propriété du time-span utiliser :
+- Certains PeIt n'ont pas d'information de début d'existence et/ou de fin d'existence mais uniquement des dates `[object]_begin_year` et `[object]_end_year` indiquées dans leur table principale. Ces deux dates correspondent chacune à un événement différent (sauf exception), elles expriment donc la temporalité de ces événements.
+- Ces dates peuvent être qualifiées par les colonnes `[object]_notes_begin` et `[object]_notes_end`. Cette qualification permet d'indiquer quelle propriété du time-span utiliser :
 
 | notes_begin / notes_end | valeur correspondante | propriété GV |
 | ----------- | ------------ | ------------ |
@@ -85,10 +85,10 @@ Liste fermée :
 
 ### Compléments et notes
 
-- Dans la BHP, il est possible d'ajouter des compléments ou des notes sur les dates des entités temporelles, ce qui n'est pas possible dans GV. Il faut pouvoir cependant conserver cette information en ajoutant un commentaire dans l'événement. Ces données se trouvent dans les colonnes information_date.complement, information_date.notes et information_date.date_hour_label.
-  - cas 1 : information_date.complement et information_date.date_hour_label
+- Dans la BHP, il est possible d'ajouter des compléments ou des notes sur les dates des entités temporelles, ce qui n'est pas possible dans GV. Il faut pouvoir cependant conserver cette information en ajoutant un commentaire dans l'événement. Ces données se trouvent dans les colonnes `information_date.complement`, `information_date.notes` et `information_date.date_hour_label`.
+  - cas 1 : `information_date.complement` et `information_date.date_hour_label`
     - TeEn [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [geov:P22 has comment type](https://ontome.net/property/1866) "Compléments sur la date" (id GV 8065621).
-  - cas 2 : information_date.notes
+  - cas 2 : `information_date.notes`
     - TeEn [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [geov:P22 has comment type](https://ontome.net/property/1866) "Notes sur la date" (id GV 8065632).
 
 ## Compléments sur les noms
