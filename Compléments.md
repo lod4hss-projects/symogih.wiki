@@ -42,13 +42,13 @@ Liste fermée :
 ### Type de date
 - Dans la BHP, les dates peuvent être typées : 
   - La plus simple, une date unique :
-    - Date unique : information_date.fk_abob_type_information_date = 246 -> P82 at some time within
+    - Date unique : `information_date.fk_abob_type_information_date` = 246 -> [P82 at some time within](https://ontome.net/property/72)
   - Si la date unique n'est pas exactement connue, l'utilisateur a pu préciser un intervalle :
-    - Date unique (à partir de, inclus) : information_date.fk_abob_type_information_date = 1125 -> P82a begin of the begin
-    - Date unique (jusqu'à, inclus) : information_date.fk_abob_type_information_date = 1126 -> P82b end of the end
+    - Date unique (à partir de, inclus) : `information_date.fk_abob_type_information_date` = 1125 -> [P82a begin of the begin](https://ontome.net/property/152)
+    - Date unique (jusqu'à, inclus) : `information_date.fk_abob_type_information_date` = 1126 -> [P82b end of the end](https://ontome.net/property/153)
   - Si on connaît une période intermédiaire sûre :
-    - Période intermédiaire (à partir de, inclus) : information_date.fk_abob_type_information_date = 1289 -> P81a end of the begin
-    - Période intermédiaire (jusqu'à, inclus) : information_date.fk_abob_type_information_date = 1290 -> P81b begin of the end
+    - Période intermédiaire (à partir de, inclus) : `information_date.fk_abob_type_information_date` = 1289 -> [P81a end of the begin](https://ontome.net/property/150)
+    - Période intermédiaire (jusqu'à, inclus) : `information_date.fk_abob_type_information_date` = 1290 -> [P81b begin of the end](https://ontome.net/property/151)
 - Autres types voir tableau
 
 | Type date symogih | pk abob symogih | propriété GV |
@@ -68,7 +68,7 @@ Liste fermée :
 
 ### Indication de fiabilité
 - Dans la BHP, il est possible aussi de préciser la fiabilité de la date, ce qui n'est pas possible dans GV. Si elle est exacte, aucun problème. Si elle est postulée ou reconstituée, il faut garder la trace de cette précision en ajoutant un commentaire dans l'événement. Cf. https://github.com/geovistory/symogih/wiki/Compl%C3%A9ments
-  - TeEn geov:P19 has comment geov:C20 Comment avec pour valeur "Date reconstituée" (certainty_date = 2) ou "Date postulée" (certainty_date = 3).
+  - TeEn [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) avec pour valeur "Date reconstituée" (certainty_date = 2) ou "Date postulée" (certainty_date = 3).
   - Pour indiquer qu'il ne s'agit pas d'un commentaire sur l'entité temporelle mais bien sur la date de cette entité, ajouter un type "Commentaire sur la date" (id GV 7953586) comme valeur pour P22 has comment type.
 
 ### Qualification des dates d'un PeIt
@@ -87,20 +87,20 @@ Liste fermée :
 
 - Dans la BHP, il est possible d'ajouter des compléments ou des notes sur les dates des entités temporelles, ce qui n'est pas possible dans GV. Il faut pouvoir cependant conserver cette information en ajoutant un commentaire dans l'événement. Ces données se trouvent dans les colonnes information_date.complement, information_date.notes et information_date.date_hour_label.
   - cas 1 : information_date.complement et information_date.date_hour_label
-    - TeEn geov:P19 has comment geov:C20 Comment geov:P22 has comment type "Compléments sur la date" (id GV 8065621).
+    - TeEn [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [geov:P22 has comment type](https://ontome.net/property/1866) "Compléments sur la date" (id GV 8065621).
   - cas 2 : information_date.notes
-    - TeEn geov:P19 has comment geov:C20 Comment geov:P22 has comment type "Notes sur la date" (id GV 8065632).
+    - TeEn [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [geov:P22 has comment type](https://ontome.net/property/1866) "Notes sur la date" (id GV 8065632).
 
 ## Compléments sur les noms
 
 ### Nom standard
 - Les objets peuvent avoir plusieurs noms mais un seul nom standard qui correspond au "favorite" de la BHP.
-  - [object]_name.is_standard_name = TRUE
+  - `[object]_name.is_standard_name` = TRUE
 
 ### Type de nom
 - Dans la BHP, les noms peuvent être typés :
-  - Pour les acteurs : actor_name.fk_abob_name_type
-  - Pour les autres objets : [objet]_name.fk_abob_[objet]_name_type
+  - Pour les acteurs : `actor_name.fk_abob_name_type`
+  - Pour les autres objets : `[objet]_name.fk_abob_[objet]_name_type`
 - Alignement GV :
   - Pour les acteurs : [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) [sdh:P14 has appellation for language type](https://ontome.net/property/1430) [sdh:C39 Person Appellation in a Language Type](https://ontome.net/class/869/namespace/3)
   - Pour les autres objets : [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [sdh:P14 has appellation for language type](https://ontome.net/property/1430) [sdh:C12 Appellation in a Language Type](https://ontome.net/class/630)
@@ -134,15 +134,15 @@ En cas d'absence de type, on considère qu'il s'agit d'un "Nom".
 ### Temporalité des noms
 
 - Dans la BHP, l'utilisation des noms peut être associée à une temporalité avec une date de début et une date de fin : 
-  - Date de début : XX_name.begin_year -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [crm:P82a begin of the begin](https://ontome.net/property/152) "XX_name.begin_year"
-  - Date de fin : XX_name.end_year -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [crm:P82b end of the end](https://ontome.net/property/153) "XX_name.begin_year"
+  - Date de début : `[object]_name.begin_year` -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [crm:P82a begin of the begin](https://ontome.net/property/152) "`[object]_name.begin_year`"
+  - Date de fin : `[object]_name.end_year` -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [crm:P82b end of the end](https://ontome.net/property/153) "`[object]_name.begin_year`"
 - Ces dates peuvent être commentées :
-  - Commentaire sur la date de début : XX_name.comment_begin_year -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [XX_name.comment_begin_year] [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date de début" (id GV 8257279).
-  - Commentaire sur la date de fin : XX_name.comment_end_year -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [XX_name.comment_end_year] [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date de fin" (id GV 8257290).
+  - Commentaire sur la date de début : `[object]_name.comment_begin_year` -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [`[object]_name.comment_begin_year`] [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date de début" (id GV 8257279).
+  - Commentaire sur la date de fin : `[object]_name.comment_end_year` -> [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) OU [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) [`[object]_name.comment_end_year`] [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date de fin" (id GV 8257290).
 
 ## Association à un projet
 - cf. Semantic-Data-for-Humanities/Alignement_symogih.org#176
-- associate_project.fk_collective_actor [associate_project.fk_object = actor.concat_actr]
+- `associate_project.fk_collective_actor` [`associate_project.fk_object` = `actor.concat_actr`]
 
 ### Règles d'association
 
