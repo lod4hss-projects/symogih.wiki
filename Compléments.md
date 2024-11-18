@@ -92,9 +92,15 @@ Liste fermée :
 | vide | vide | P82 |
 
 ### Indication de fiabilité des dates d'un PeIt
-- De même que les TeEn, il est possible dans la BHP d'indiquer la fiabilité des dates de début/fin d'existence pour les PeIt. Si elle est exacte, aucun problème. Si elle est postulée ou reconstituée, il faut garder la trace de cette précision en ajoutant un commentaire dans l'événement. Cf. https://github.com/geovistory/symogih/wiki/Compl%C3%A9ments
-  - TeEn [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) avec pour valeur "Date reconstituée" (`[object].certainty_begin` = 2 et/ou `[object].certainty_end` = 2) ou "Date postulée" (`[object].certainty_begin` = 3 et/ou `[object].certainty_end` = 3).
-  - Pour indiquer qu'il ne s'agit pas d'un commentaire sur l'entité temporelle mais bien sur la date de cette entité, ajouter un type un comment type : [geov:C20 Comment](https://ontome.net/class/900) [geov:P22 has comment type](https://ontome.net/property/1866) "Commentaire sur la date" (id GV 7953586).
+- De même que les TeEn, il est possible dans la BHP d'indiquer la fiabilité des dates de début/fin d'existence pour les PeIt dans les champs `[object]_certainty_begin` et `[object]_certainty_end`. Si elle est exacte, aucun problème. Si elle est postulée ou reconstituée, il faut garder la trace de cette précision en ajoutant un commentaire dans l'événement. Cf. https://github.com/geovistory/symogih/wiki/Compl%C3%A9ments
+- TeEn [geov:P19 has comment](https://ontome.net/property/1763) [geov:C20 Comment](https://ontome.net/class/900) avec le commentaire suivant :
+
+| certainty_begin | certainty_end | Commentaire |
+|--|--|--|
+| 2 | | Date de début reconstituée |
+|  | 2 | Date de fin reconstituée |
+| 3 | | Date de début postulée |
+|  | 3 | Date de fin postulée |
 
 ## Compléments sur les noms
 
