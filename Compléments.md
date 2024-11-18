@@ -102,8 +102,8 @@ Liste fermée :
   - Pour les acteurs : actor_name.fk_abob_name_type
   - Pour les autres objets : [objet]_name.fk_abob_[objet]_name_type
 - Alignement GV :
-  - Pour les acteurs : sdh:C38 Person Appellation in a Language sdh:P14 has appellation for language type sdh:C39 Person Appellation in a Language Type
-  - Pour les autres objets : sdh:C11 Appellation in a Language sdh:P14 has appellation for language type sdh:C12 Appellation in a Language Type
+  - Pour les acteurs : [sdh:C38 Person Appellation in a Language](https://ontome.net/class/868) [sdh:P14 has appellation for language type](https://ontome.net/property/1430) [sdh:C39 Person Appellation in a Language Type](https://ontome.net/class/869/namespace/3)
+  - Pour les autres objets : [sdh:C11 Appellation in a Language](https://ontome.net/class/365) [sdh:P14 has appellation for language type](https://ontome.net/property/1430) [sdh:C12 Appellation in a Language Type](https://ontome.net/class/630)
 
 #### Alignement des types
 
