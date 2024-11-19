@@ -28,14 +28,14 @@ Liste fermée :
 - Langue : `[object].text_property.lang_iso_code` [défaut fra]
 
 ## Notices d'autorité
-- cf. Semantic-Data-for-Humanities/Alignement_symogih.org#167
-- URI de l'autorité : resource_address.uri | documentation.identifier
-- Avec :
-  - `documentation.fk_documented_object` = objet de départ
-  - `documentation.fk_documenting_entity` = objet numérique correspondant à l'institution qui attribue l'autorité
-  - `documentation.identifier` = l'identifiant dans le système d'autorité
-  - `resource_adress_concatenation.fk_digital_object` = `documentation.fk_documenting_entity` [moins DiOb...]
-  - `resource_adress_concatenation.fk_resource_address` = `resource_adress.pk_ressource_adress`
+- Propriété : [crm-sup:P8 same as URI](https://ontome.net/property/1943) (cf. [#162](https://github.com/Semantic-Data-for-Humanities/Alignement_symogih.org/issues/162))
+- URI C30 de l'autorité : concaténation de `resource_address.uri` et `documentation.identifier`
+  - Avec :
+    - `documentation.fk_documented_object` = objet de départ
+    - `documentation.fk_documenting_entity` = objet numérique correspondant à l'institution qui attribue l'autorité
+    - `documentation.identifier` = l'identifiant dans le système d'autorité
+    - `resource_adress_concatenation.fk_digital_object` = `documentation.fk_documenting_entity` [moins DiOb...]
+    - `resource_adress_concatenation.fk_resource_address` = `resource_adress.pk_ressource_adress`
 
 ## Compléments sur les dates
 
