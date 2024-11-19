@@ -19,7 +19,7 @@ Liste fermée :
 
 ## Notices texte
 - Les objets BHP sont définis par des notices qui peuvent être de plusieurs types : notices, notices web, compléments et notes.
-- cf. Semantic-Data-for-Humanities/Alignement_symogih.org#167
+- cf. [#162](https://github.com/Semantic-Data-for-Humanities/Alignement_symogih.org/issues/162)
 
 - Alignement GV :
   - notice web ou notice : `[objet]_text_property.property_type` = notice_web OR notice -> PeIt [geov:P18 has definition](https://ontome.net/property/1762) [geov:C19 Definition](https://ontome.net/class/899) = `[objet]_text_property.text`
